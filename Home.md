@@ -55,6 +55,9 @@
 - ✅ нахождение определителя
 - ✅ приведение к треугольному виду (LU-разложение в разработке)
 
+<br>
+<br>
+
 ### [СЛАУ Крамером](src/main/java/alim/math/matrix/slau/Cramer.java)
 
 Алгоритм вышел довольно жёстким и сложным, однако же я его закончил, хехе)). Чтоб понять, что происходит, давайте решим
@@ -81,6 +84,9 @@
 В итоге имеем:
 
 ![all](https://raw.githubusercontent.com/AlimKugot/HigherMathJava/master/img/slauCramer/all.png)
+
+<br>
+<br>
 
 ## Полиномы
 
